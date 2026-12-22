@@ -15,9 +15,9 @@ audit it with stitch itself.
 
 ## Current state (maintained by the sync)
 
-Anchor: `326705b3e9189548`
-Entries: 604
-Board bookings mirrored: 251
+Anchor: `c12929ffdc237df8`
+Entries: 615
+Board bookings mirrored: 256
 
 The anchor is the ledger's head hash. If it does not equal the head
 hash you compute from `bookings.jsonl` yourself (see *Verify it
